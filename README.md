@@ -47,11 +47,12 @@ Right now I'm building hands-on IIoT pipelines (PLC → edge → database → cl
 ![PackML](https://img.shields.io/badge/PackML-1F4E79?style=flat)
 ![PMP](https://img.shields.io/badge/PMP®-0B3D91?style=flat)
 
-**Also**
+**Scripting for automation tasks (AI-assisted)**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+**AI content creation**
+I produce videos, images and simple apps with generative AI tools.
 
 ## 📂 Projects
 
