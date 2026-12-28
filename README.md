@@ -1,47 +1,65 @@
+<h1 align="center">Abdulrhman S. Al-Gazar | عبدالرحمن شريف الجزار</h1>
+<p align="center"><b>R&D Senior Industrial Automation Engineer · PMP®</b><br>
+PLC · SCADA · Motion Control · ISA-88 Batch · IIoT · AI for Automation</p>
 
-<img width="250" align="right" src="https://c.tenor.com/_DOBjnGspYAAAAAM/code-coding.gif">
-
-<h3 align="center">
-  Welcome to Abdulrhman Sherif AL-Gazar's profile!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h3>
-
-<!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=R-D%20Industrial%20Automation%20Engineer;Firm%20Knowledge%20Open%20Imagination&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&size=22"></a>
-</p> 
+  <a href="https://www.linkedin.com/in/abdulrhman-s-al-gazar-960116/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:abdulrhman.s.algazar@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-- 🏢 I'm an R&D industrial automation engineer at ELARABY R&d Center 
-- 👨‍💻 As a CS student, I'm constantly learning and exploring new technologies to improve my skills.
-- 💬 Ask me about my experience with JavaScript, ReactJS, and NodeJS, or anything related to web development.
-- ⚡ Fun Fact: I'm a coffee enthusiast and my perfect day would start and end with a cup of coffee.
-- 👨‍💻 Check out my portfolio at https://yousef-dergham.netlify.app/ to see some of the projects I've worked on.
+---
 
+## 👋 About me
 
-### Connect with Me :
+I design and commission control systems for industrial machines and processes, from the PLC program to the HMI/SCADA screens and the FAT/SAT on site. I also coordinate projects end to end as a certified PMP.
 
-<a href="https://www.linkedin.com/in/abdulrhman-s-al-gazar-960116/" target="_blank"><img src="https://img.shields.io/badge/-Abdulrhman%20Sherif-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white"/></a>
-<a href="https://t.me/Abdulrhman_Sherif" target="_blank"><img src="https://img.shields.io/badge/-Abdulrhman%20Sherif-0077B5?style=for-the-badge&logo=Telegram&logoColor=white"/></a>
-### 🛠 &nbsp;Tech Stack
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![React.js](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)
-![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js&logoColor=339933)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-![Sass](https://img.shields.io/badge/-Sass-05122A?style=flat&logo=sass)&nbsp;
-![GraphQL](https://img.shields.io/badge/-GraphQL-05122A?style=flat&logo=GraphQL)&nbsp;
-![C](https://img.shields.io/badge/-C-05122A?style=flat&logo=C)&nbsp;
-![Python](https://img.shields.io/badge/-Python%20-05122A?style=flat&logo=python)&nbsp;
+Right now I'm building hands-on IIoT pipelines (PLC → edge → database → cloud) and exploring how AI agents can help automation engineers write and review PLC code.
 
+## 👋 نبذة عني
 
+مهندس أتمتة صناعية في البحث والتطوير. بصمّم وأشغّل أنظمة التحكم للماكينات والعمليات الصناعية، من برنامج الـ PLC لشاشات الـ HMI والـ SCADA لاختبارات FAT وSAT في الموقع، وبنسّق المشاريع من أولها لآخرها كمدير مشاريع معتمد PMP.
 
+حاليًا ببني مشاريع IIoT عملية (من الـ PLC للـ Edge لقاعدة البيانات للسحابة)، وبجرّب إزاي وكلاء الذكاء الاصطناعي يساعدوا مهندس الأتمتة في كتابة ومراجعة كود الـ PLC.
 
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yousefdergham&show_icons=true&locale=en&layout=compact&theme=radical" alt="most used languages" />
-<br>
-<a href="https://komarev.com/ghpvc/?username=yousefdergham&style=for-the-badge">
-    <img src="https://komarev.com/ghpvc/?username=yousefdergham&style=for-the-badge">
-</a>
+## 🛠 What I work with
+
+**PLC & motion**
+![Siemens TIA Portal](https://img.shields.io/badge/Siemens_TIA_Portal-009999?style=flat&logo=siemens&logoColor=white)
+![CODESYS](https://img.shields.io/badge/CODESYS-E2001A?style=flat)
+![Schneider Electric](https://img.shields.io/badge/Schneider_Electric-3DCD58?style=flat&logo=schneiderelectric&logoColor=white)
+![Delta](https://img.shields.io/badge/Delta_PLC-0055A4?style=flat)
+
+**HMI & SCADA**
+![WinCC](https://img.shields.io/badge/WinCC-009999?style=flat&logo=siemens&logoColor=white)
+![AVEVA Citect SCADA](https://img.shields.io/badge/AVEVA_Citect_SCADA-FF6A13?style=flat)
+![Vijeo Designer](https://img.shields.io/badge/Vijeo_Designer-3DCD58?style=flat)
+
+**Protocols & IIoT**
+![PROFINET](https://img.shields.io/badge/PROFINET-6F2C91?style=flat)
+![Modbus](https://img.shields.io/badge/Modbus-555555?style=flat)
+![OPC UA](https://img.shields.io/badge/OPC_UA-2B5EA7?style=flat)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white)
+![Node-RED](https://img.shields.io/badge/Node--RED-8F0000?style=flat&logo=nodered&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+
+**Standards & methods**
+![ISA-88](https://img.shields.io/badge/ISA--88_Batch-1F4E79?style=flat)
+![PackML](https://img.shields.io/badge/PackML-1F4E79?style=flat)
+![PMP](https://img.shields.io/badge/PMP®-0B3D91?style=flat)
+
+**Also**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## 📂 Projects
+
+| Project | What it is |
+|---|---|
+| [اجتماع النقط · Igtima Alnokat](https://github.com/Abdulrhman-Al-Gazar/igtima-alnokat) | A calm Arabic app for building habits and tracking daily tasks. Works fully offline. |
+
+## 📫 Let's connect
+
+Open to talking about automation, IIoT and project delivery.
+يسعدني التواصل في أي حاجة تخص الأتمتة والـ IIoT وإدارة المشاريع.
